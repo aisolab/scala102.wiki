@@ -1,5 +1,9 @@
 # Scala102
 LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](http://allaboutscala.com/)의 내용을 같이 정리함.
+스터디의 내용을 정리하는 것이므로 다음과 같은 순서로 진행
+사전학습: LearningScala의 진도
+사후학습: allaboustscala에서 사전학습에서 뺀 진도와 대응되는 부분을 읽기
+
 # LearningScala
 ### 1. 스칼라 시작하기
 ### 2. 데이터로 작업하기: 리터럴, 값, 변수, 타입
