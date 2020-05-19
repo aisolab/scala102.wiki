@@ -10,7 +10,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 ### 2. 데이터로 작업하기: 리터럴, 값, 변수, 타입
 0. [개요](https://github.com/aisolab/scala102/wiki/02-0.-%EA%B0%9C%EC%9A%94)
 1. [값](https://github.com/aisolab/scala102/wiki/02-1.-%EA%B0%92)
-2. 변수
+2. [변수](https://github.com/aisolab/scala102/wiki/02-2.-%EB%B3%80%EC%88%98)
 3. 명명
 4. 타입
 5. 요약
