@@ -16,7 +16,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 5. 요약
 6. 연습문제
 ### 3. 표현식과 조건문
-0. [개요]()
+0. [개요](https://github.com/aisolab/scala102/wiki/03-0.-%EA%B0%9C%EC%9A%94)
 1. [표현식]()
 2. [If...Else 표현식 블록]()
 3. [매치표현식]()
