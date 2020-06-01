@@ -20,6 +20,6 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 1. [표현식](https://github.com/aisolab/scala102/wiki/03-1.-%ED%91%9C%ED%98%84%EC%8B%9D)
 2. [If...Else 표현식 블록](https://github.com/aisolab/scala102/wiki/03-2.-If-...-Else-%ED%91%9C%ED%98%84%EC%8B%9D-%EB%B8%94%EB%A1%9D)
 3. [매치표현식](https://github.com/aisolab/scala102/wiki/03-3.-%EB%A7%A4%EC%B9%98%ED%91%9C%ED%98%84%EC%8B%9D)
-4. [루프]()
+4. [루프](https://github.com/aisolab/scala102/wiki/03-4.-%EB%A3%A8%ED%94%84)
 5. 요약
 6. 연습문제
