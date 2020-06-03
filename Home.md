@@ -24,7 +24,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 5. 요약
 6. 연습문제
 ### 4. 함수
-0. [개요]()
+0. [개요](https://github.com/aisolab/scala102/wiki/04-0.-%EA%B0%9C%EC%9A%94)
 1. [프로시저]()
 2. [빈 괄호를 가지는 함수]()
 3. [표현식 블록을 이용한 함수 호출]()
