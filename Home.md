@@ -27,7 +27,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 0. [개요](https://github.com/aisolab/scala102/wiki/04-0.-%EA%B0%9C%EC%9A%94)
 1. [프로시저](https://github.com/aisolab/scala102/wiki/04-1.-%ED%94%84%EB%A1%9C%EC%8B%9C%EC%A0%80)
 2. [빈 괄호를 가지는 함수](https://github.com/aisolab/scala102/wiki/04-2.-%EB%B9%88-%EA%B4%84%ED%98%B8%EB%A5%BC-%EA%B0%80%EC%A7%80%EB%8A%94-%ED%95%A8%EC%88%98)
-3. [표현식 블록을 이용한 함수 호출]()
+3. [표현식 블록을 이용한 함수 호출](https://github.com/aisolab/scala102/wiki/04-3.-%ED%91%9C%ED%98%84%EC%8B%9D-%EB%B8%94%EB%A1%9D%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%95%A8%EC%88%98-%ED%98%B8%EC%B6%9C)
 4. [재귀 함수]()
 5. [중첩 함수]()
 6. [이름으로 매개변수를 지정하여 함수 호출하기]()
