@@ -29,7 +29,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 2. [빈 괄호를 가지는 함수](https://github.com/aisolab/scala102/wiki/04-2.-%EB%B9%88-%EA%B4%84%ED%98%B8%EB%A5%BC-%EA%B0%80%EC%A7%80%EB%8A%94-%ED%95%A8%EC%88%98)
 3. [표현식 블록을 이용한 함수 호출](https://github.com/aisolab/scala102/wiki/04-3.-%ED%91%9C%ED%98%84%EC%8B%9D-%EB%B8%94%EB%A1%9D%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%95%A8%EC%88%98-%ED%98%B8%EC%B6%9C)
 4. [재귀 함수](https://github.com/aisolab/scala102/wiki/04-4.-%EC%9E%AC%EA%B7%80%ED%95%A8%EC%88%98)
-5. [중첩 함수]()
+5. [중첩 함수](https://github.com/aisolab/scala102/wiki/04-5.-%EC%A4%91%EC%B2%A9%ED%95%A8%EC%88%98)
 6. [이름으로 매개변수를 지정하여 함수 호출하기](https://github.com/aisolab/scala102/wiki/04-6.-%EC%9D%B4%EB%A6%84%EC%9C%BC%EB%A1%9C-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%EB%A5%BC-%EC%A7%80%EC%A0%95%ED%95%98%EC%97%AC-%ED%95%A8%EC%88%98-%ED%98%B8%EC%B6%9C%ED%95%98%EA%B8%B0)
 7. [기본값을 갖는 매개변수]()
 8. [가변 매개변수]()
