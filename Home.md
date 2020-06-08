@@ -43,7 +43,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 0. [개요](https://github.com/aisolab/scala102/wiki/05-0.-%EA%B0%9C%EC%9A%94)
 1. [함수 타입과 값](https://github.com/aisolab/scala102/wiki/05-1.-%ED%95%A8%EC%88%98-%ED%83%80%EC%9E%85%EA%B3%BC-%EA%B0%92)
 2. [고차 함수](https://github.com/aisolab/scala102/wiki/05-2.-%EA%B3%A0%EC%B0%A8-%ED%95%A8%EC%88%98)
-3. [함수 리터럴]()
+3. [함수 리터럴](https://github.com/aisolab/scala102/wiki/05-3.-%ED%95%A8%EC%88%98-%EB%A6%AC%ED%84%B0%EB%9F%B4)
 4. [자리표시자 구문]()
 5. [부분 적용 함수와 커링]()
 6. [이름에 의한 호출 매개변수]()
