@@ -32,7 +32,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 5. [중첩 함수](https://github.com/aisolab/scala102/wiki/04-5.-%EC%A4%91%EC%B2%A9%ED%95%A8%EC%88%98)
 6. [이름으로 매개변수를 지정하여 함수 호출하기](https://github.com/aisolab/scala102/wiki/04-6.-%EC%9D%B4%EB%A6%84%EC%9C%BC%EB%A1%9C-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%EB%A5%BC-%EC%A7%80%EC%A0%95%ED%95%98%EC%97%AC-%ED%95%A8%EC%88%98-%ED%98%B8%EC%B6%9C%ED%95%98%EA%B8%B0)
 7. [기본값을 갖는 매개변수](https://github.com/aisolab/scala102/wiki/04-7.-%EA%B8%B0%EB%B3%B8%EA%B0%92%EC%9D%84-%EA%B0%96%EB%8A%94-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98)
-8. [가변 매개변수]()
+8. [가변 매개변수](https://github.com/aisolab/scala102/wiki/04-8.-%EA%B0%80%EB%B3%80-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98)
 9. [매개변수 그룹]()
 10. [타입 매개변수]()
 11. [메소드와 연산자]()
