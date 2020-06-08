@@ -35,7 +35,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 8. [가변 매개변수](https://github.com/aisolab/scala102/wiki/04-8.-%EA%B0%80%EB%B3%80-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98)
 9. [매개변수 그룹](https://github.com/aisolab/scala102/wiki/04-9.-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98-%EA%B7%B8%EB%A3%B9)
 10. [타입 매개변수](https://github.com/aisolab/scala102/wiki/04-10.-%ED%83%80%EC%9E%85-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98)
-11. [메소드와 연산자]()
+11. [메소드와 연산자](https://github.com/aisolab/scala102/wiki/04-11.-%EB%A9%94%EC%86%8C%EB%93%9C%EC%99%80-%EC%97%B0%EC%82%B0%EC%9E%90)
 12. 가독성 있는 함수 작성하기
 13. 요약
 14. 연습문제
