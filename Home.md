@@ -40,7 +40,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 13. 요약
 14. 연습문제
 ### 5. 일급 함수
-0. [개요]()
+0. [개요](https://github.com/aisolab/scala102/wiki/05-0.-%EA%B0%9C%EC%9A%94)
 1. [함수 타입과 값]()
 2. [함수 리터럴]()
 3. [자리표시자 구문]()
