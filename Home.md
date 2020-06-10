@@ -45,7 +45,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 2. [고차 함수](https://github.com/aisolab/scala102/wiki/05-2.-%EA%B3%A0%EC%B0%A8-%ED%95%A8%EC%88%98)
 3. [함수 리터럴](https://github.com/aisolab/scala102/wiki/05-3.-%ED%95%A8%EC%88%98-%EB%A6%AC%ED%84%B0%EB%9F%B4)
 4. [자리표시자 구문](https://github.com/aisolab/scala102/wiki/05-4.-%EC%9E%90%EB%A6%AC%ED%91%9C%EC%8B%9C%EC%9E%90-%EA%B5%AC%EB%AC%B8)
-5. [부분 적용 함수와 커링]()
+5. [부분 적용 함수와 커링](https://github.com/aisolab/scala102/wiki/05-5.-%EB%B6%80%EB%B6%84-%EC%A0%81%EC%9A%A9-%ED%95%A8%EC%88%98%EC%99%80-%EC%BB%A4%EB%A7%81)
 6. [이름에 의한 호출 매개변수]()
 7. [부분 함수]()
 8. [함수 리터럴 블록으로 고차 함수 호출하기]()
