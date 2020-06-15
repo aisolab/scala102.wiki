@@ -54,7 +54,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 ### 6. 보편적인 컬렉션
 0. [개요](https://github.com/aisolab/scala102/wiki/06-0.-%EA%B0%9C%EC%9A%94)
 1. [리스트, 집합, 그리고 맵](https://github.com/aisolab/scala102/wiki/06-1.-%EB%A6%AC%EC%8A%A4%ED%8A%B8,-%EC%A7%91%ED%95%A9,-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EB%A7%B5)
-2. [리스트에는 무엇이 있는가?]()
+2. [리스트에는 무엇이 있는가?](https://github.com/aisolab/scala102/wiki/06-2.-%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%97%90%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%B4-%EC%9E%88%EB%8A%94%EA%B0%80%3F)
 3. [리스트 산술 연산]()
 4. [리스트 매핑]()
 5. [리스트 축소하기]()
