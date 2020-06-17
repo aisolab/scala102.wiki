@@ -57,7 +57,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 2. [리스트에는 무엇이 있는가?](https://github.com/aisolab/scala102/wiki/06-2.-%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%97%90%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%B4-%EC%9E%88%EB%8A%94%EA%B0%80%3F)
 3. [리스트 산술 연산](https://github.com/aisolab/scala102/wiki/06-3.-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%82%B0%EC%88%A0%EC%97%B0%EC%82%B0)
 4. [리스트 매핑](https://github.com/aisolab/scala102/wiki/06-4.-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%A7%A4%ED%95%91)
-5. [리스트 축소하기]()
+5. [리스트 축소하기](https://github.com/aisolab/scala102/wiki/06-5.-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%B6%95%EC%86%8C%ED%95%98%EA%B8%B0)
 6. [컬렉션 전환하기](https://github.com/aisolab/scala102/wiki/06-6.-%EC%BB%AC%EB%A0%89%EC%85%98-%EC%A0%84%ED%99%98%ED%95%98%EA%B8%B0)
 7. [컬렉션으로 패턴 매칭하기]()
 8. 요약
