@@ -68,6 +68,6 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 2. [배열](https://github.com/aisolab/scala102/wiki/07-2.-%EB%B0%B0%EC%97%B4)
 3. [Seq와 시퀀스](https://github.com/aisolab/scala102/wiki/07-3.-Seq%EC%99%80-%EC%8B%9C%ED%80%80%EC%8A%A4)
 4. [스트림](https://github.com/aisolab/scala102/wiki/07-4.-%EC%8A%A4%ED%8A%B8%EB%A6%BC)
-5. [모나딕 컬렉션]()
+5. [모나딕 컬렉션](https://github.com/aisolab/scala102/wiki/07-5.-%EB%AA%A8%EB%82%98%EB%94%95-%EC%BB%AC%EB%A0%89%EC%85%98)
 6. 요약
 7. 연습문제
