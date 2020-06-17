@@ -62,3 +62,12 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 7. [컬렉션으로 패턴 매칭하기](https://github.com/aisolab/scala102/wiki/06-7.-%EC%BB%AC%EB%A0%89%EC%85%98%EC%9C%BC%EB%A1%9C-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD%ED%95%98%EA%B8%B0)
 8. 요약
 9. 연습문제
+### 7. 그 외의 컬렉션 
+0. [개요]()
+1. [가변적인 컬렉션]()
+2. [배열]()
+3. [Seq와 시퀀스]()
+4. [스트림]()
+5. [모나딕 컬렉션]()
+6. 요약
+7. 연습문제
