@@ -72,7 +72,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 6. 요약
 7. 연습문제
 ### 8. 클래스
-0. [개요]()
+0. [개요](https://github.com/aisolab/scala102/wiki/08-0.-%EA%B0%9C%EC%9A%94)
 1. [클래스 정의하기]()
 2. [그 외의 클래스 유형]()
 3. [그 외의 필드와 메소드 유형]()
