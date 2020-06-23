@@ -75,7 +75,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 0. [개요](https://github.com/aisolab/scala102/wiki/08-0.-%EA%B0%9C%EC%9A%94)
 1. [클래스 정의하기](https://github.com/aisolab/scala102/wiki/08-1.-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%A0%95%EC%9D%98%ED%95%98%EA%B8%B0)
 2. [그 외의 클래스 유형](https://github.com/aisolab/scala102/wiki/08-2.-%EA%B7%B8-%EC%99%B8%EC%9D%98-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%9C%A0%ED%98%95)
-3. [그 외의 필드와 메소드 유형]()
+3. [그 외의 필드와 메소드 유형](https://github.com/aisolab/scala102/wiki/08-3.-%EA%B7%B8-%EC%99%B8%EC%9D%98-%ED%95%84%EB%93%9C%EC%99%80-%EB%A9%94%EC%86%8C%EB%93%9C-%EC%9C%A0%ED%98%95)
 4. [패키징]()
 5. [프라버시 제어]()
 6. [프라이버시 접근 변경자]()
