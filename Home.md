@@ -79,6 +79,6 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 4. [패키징](https://github.com/aisolab/scala102/wiki/08-4.-%ED%8C%A8%ED%82%A4%EC%A7%95)
 5. [프라버시 제어](https://github.com/aisolab/scala102/wiki/08-5.-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%B2%84%EC%8B%9C-%EC%A0%9C%EC%96%B4)
 6. [프라이버시 접근 변경자](https://github.com/aisolab/scala102/wiki/08-6.-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%B2%84%EC%8B%9C-%EC%A0%91%EA%B7%BC-%EB%B3%80%EA%B2%BD%EC%9E%90)
-7. [종단 클래스와 봉인 클래스]()
+7. [종단 클래스와 봉인 클래스](https://github.com/aisolab/scala102/wiki/08-7.-%EC%A2%85%EB%8B%A8-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80-%EB%B4%89%EC%9D%B8-%ED%81%B4%EB%9E%98%EC%8A%A4)
 8. 요약
 9. 연습문제
