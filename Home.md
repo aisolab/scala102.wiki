@@ -85,6 +85,6 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 ### 9. 객체, 케이스 클래스, 트레이트
 0. 개요
 1. [객체](https://github.com/aisolab/scala102/wiki/09-1.-%EA%B0%9D%EC%B2%B4)
-2. [케이스 클래스]()
+2. [케이스 클래스](https://github.com/aisolab/scala102/wiki/09-2.-%EC%BC%80%EC%9D%B4%EC%8A%A4-%ED%81%B4%EB%9E%98%EC%8A%A4)
 3. [트레이트]()
 4. [인스턴스 구성원 임포트하기]()
