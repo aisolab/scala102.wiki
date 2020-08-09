@@ -88,3 +88,13 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 2. [케이스 클래스](https://github.com/aisolab/scala102/wiki/09-2.-%EC%BC%80%EC%9D%B4%EC%8A%A4-%ED%81%B4%EB%9E%98%EC%8A%A4)
 3. [트레이트](https://github.com/aisolab/scala102/wiki/09-3.--%ED%8A%B8%EB%A0%88%EC%9D%B4%ED%8A%B8)
 4. 인스턴스 구성원 임포트하기
+5. 요약
+6. 연습문제
+### 10. 고급 타입 특징
+0. 개요
+1. [튜플과 함숫값 클래스]()
+2. [묵시적 매개변수]()
+3. [묵시적 클래스]()
+4. [타입]()
+5. 요약
+6. 질문
