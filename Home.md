@@ -92,7 +92,7 @@ LearningScala 서적의 내용들을 정리, 단 필요하면 [allaboutscala](ht
 6. 연습문제
 ### 10. 고급 타입 특징
 0. 개요
-1. [튜플과 함숫값 클래스]()
+1. [튜플과 함숫값 클래스](https://github.com/aisolab/scala102/wiki/10-1.-%ED%8A%9C%ED%94%8C%EA%B3%BC-%ED%95%A8%EC%88%AB%EA%B0%92-%ED%81%B4%EB%9E%98%EC%8A%A4)
 2. [묵시적 매개변수]()
 3. [묵시적 클래스]()
 4. [타입]()
